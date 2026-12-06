@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner {
+    width: 100%;
+}
+
+html {
+    background-color: #222222;
+}
+
+body {
+    width: 512px;
+    margin: 0 auto;
+    background-color: #1b1b72;
+}
+
+.title {
+    font-family: Sigmar;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.introduction {
+    text-align: center;
+    margin: 0 60px;
+    margin-top: 80px;
+}
+
+.paragraph {
+    font-family: DM Sans;
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.download {
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    padding: 15px 50px;
+    border-radius: 15px 15px 15px 15px;
+    font-family: DM Sans;
+    font-size: 24px;
+    display: block;
+    text-decoration: none;
+
+}
+
+.open_button {
+    margin-top: 20px;
+    display: block;
+    background-color: rgb(92, 95, 241);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 15px 15px 15px 15px;
+    font-family: DM Sans;
+    font-size: 22px;
+    text-decoration: none;
+
+}
