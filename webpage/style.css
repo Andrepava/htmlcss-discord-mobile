@@ -16,6 +16,7 @@ body {
     width: 512px;
     margin: 0 auto;
     background-color: #1b1b72;
+    padding-bottom: 1px;
 }
 
 .title {
@@ -58,7 +59,7 @@ body {
 .open_button {
     margin-top: 20px;
     display: block;
-    background-color: rgb(92, 95, 241);
+    background-color: rgb(77, 80, 216);
     color: white;
     padding: 15px 30px;
     border-radius: 15px 15px 15px 15px;
@@ -66,4 +67,45 @@ body {
     font-size: 22px;
     text-decoration: none;
 
+}
+
+.video {
+    border-radius: 40px;
+    display: block;
+    width: 90%;
+    margin: 20px auto 50px;
+}
+
+.card {
+    padding: 20px;
+    padding-top: 60px;
+    background-color: rgb(133, 133, 248);
+    border-radius: 40px;
+    margin: 60px 40px;
+    position: relative;
+}
+
+.title2 {
+    font-family: Sigmar;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    text-align: left;
+    font-size: 40px;
+    line-height: 1;
+}
+
+.paragraph2 {
+    font-family: DM Sans;
+    color: white;
+    text-align: left;
+    font-weight: 500;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.icon {
+    position: absolute;
+    width: 100px;
+    top: -50px;
+    left: 60px;
 }
