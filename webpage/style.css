@@ -20,7 +20,7 @@ body {
 }
 
 .title {
-    font-family: Sigmar;
+    font-family: Sigmar, cursive;
     color: white;
     text-transform: uppercase;
     text-align: center;
@@ -35,7 +35,7 @@ body {
 }
 
 .paragraph {
-    font-family: DM Sans;
+    font-family: DM Sans, cursive;
     color: white;
     text-align: center;
     font-weight: 500;
@@ -49,7 +49,7 @@ body {
     color: black;
     padding: 15px 50px;
     border-radius: 15px 15px 15px 15px;
-    font-family: DM Sans;
+    font-family: DM Sans, cursive;
     font-size: 24px;
     display: block;
     text-decoration: none;
@@ -63,7 +63,7 @@ body {
     color: white;
     padding: 15px 30px;
     border-radius: 15px 15px 15px 15px;
-    font-family: DM Sans;
+    font-family: DM Sans, cursive;
     font-size: 22px;
     text-decoration: none;
 
@@ -79,14 +79,14 @@ body {
 .card {
     padding: 20px;
     padding-top: 60px;
-    background-color: rgb(133, 133, 248);
+    background-image: linear-gradient(to bottom, #e879f9, #4338ca);
     border-radius: 40px;
     margin: 60px 40px;
     position: relative;
 }
 
 .title2 {
-    font-family: Sigmar;
+    font-family: Sigmar, cursive;
     color: rgb(255, 255, 255);
     text-transform: uppercase;
     text-align: left;
@@ -95,7 +95,7 @@ body {
 }
 
 .paragraph2 {
-    font-family: DM Sans;
+    font-family: DM Sans, cursive;
     color: white;
     text-align: left;
     font-weight: 500;
@@ -107,5 +107,6 @@ body {
     position: absolute;
     width: 100px;
     top: -50px;
-    left: 60px;
+    left: 50%;
+    translate: -50% 0;
 }
